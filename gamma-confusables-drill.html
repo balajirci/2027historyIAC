@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Negs Confusables Drill - Gamma Week</title>
+<style>
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --card:#f4f4f2; --border:#d8d8d2;
+  --accent:#14532d; --accent-fg:#ffffff; --good:#15803d; --bad:#b91c1c;
+  --muted:#555555; --reveal:#eef6ee;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121212; --fg:#e8e8e8; --card:#1e1e1e; --border:#3a3a3a;
+    --accent:#4ade80; --accent-fg:#052e16; --good:#4ade80; --bad:#f87171;
+    --muted:#aaaaaa; --reveal:#16241a;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.4rem;margin:0 0 4px}
+h2{font-size:1.05rem;margin:0 0 8px}
+p{margin:6px 0}
+.sub{color:var(--muted);font-size:.95rem}
+.protocol{border:2px solid var(--accent);border-radius:10px;padding:12px 14px;margin:16px 0}
+.protocol ol{margin:6px 0 0;padding-left:22px}
+.score{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--border);
+  font-weight:700;z-index:5}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:14px;margin:16px 0}
+.clues{margin:8px 0;padding-left:20px}
+.clues li{margin:4px 0}
+.disc{font-style:italic;color:var(--muted)}
+.choices{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+.choices button{flex:1;min-width:140px;padding:10px 12px;font-size:1rem;cursor:pointer;
+  border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg)}
+.choices button:disabled{opacity:.55;cursor:default}
+.answer{display:none;background:var(--reveal);border-radius:8px;padding:10px 12px;margin-top:10px}
+.answer.show{display:block}
+.answer .verdict{font-weight:700}
+.answer .verdict.good{color:var(--good)}
+.answer .verdict.bad{color:var(--bad)}
+.why{margin:6px 0}
+.src{font-size:.85rem;color:var(--muted)}
+footer{margin-top:28px;border-top:1px solid var(--border);padding-top:12px;font-size:.9rem;color:var(--muted)}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Confusables Drill: His Own Red Misses</h1>
+<p class="sub">Built from Abhinav's Dec 5, 2026 Red Set History transcript. Eight pairs, one per
+neg. Five minutes, Friday Dec 11 warm-up slot in the Gamma week plan - or any day this week.
+Pick an answer for each card before revealing it. First pick counts.</p>
+
+<div class="score" id="score">Score: 0 / 8 on first pick</div>
+
+<div class="protocol">
+<h2>Round 1 protocol - the rule this drill trains</h2>
+<ol>
+<li>No buzz before the discriminating clue. If two adjacent answers are both live, wait for the clue that separates them.</li>
+<li>Never buzz blank. No answer ready means no buzz.</li>
+<li>Answer-type check before speaking: person, place, event, or thing.</li>
+<li>Pause, then answer. First word counts.</li>
+</ol>
+</div>
+
+<!-- 1 Maya / Aztec -->
+<div class="card" data-pair="maya">
+<h2>1. Maya or Aztec?</h2>
+<p>The question that caught him (Red Round 1, Q11):</p>
+<ul class="clues">
+<li>The tomb of the Red Queen, covered with cinnabar powder.</li>
+<li>Pakal the Great was buried at that site.</li>
+<li>A carved stone block called Altar Q; a ruler whose name means "Great Sun Quetzal Macaw" ruled Copan, in modern Honduras.</li>
+</ul>
+<p class="disc">He answered: Aztec. Correct answer: Maya.</p>
+<div class="choices">
+<button data-choice="Maya">Maya</button>
+<button data-choice="Aztec">Aztec</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> Copan and Palenque (Pakal's city) are Maya cities. The Aztec
+centre was Tenochtitlan, in the Valley of Mexico - a different place, a different empire,
+centuries later. "Mesoamerican" is the shared neighbourhood; the city name is the door.</p>
+<p class="why"><b>Wait for:</b> a named city (Copan, Palenque, Tikal = Maya; Tenochtitlan = Aztec).</p>
+</div>
+</div>
+
+<!-- 2 Brazil / Argentina -->
+<div class="card" data-pair="brazil">
+<h2>2. Brazil or Argentina?</h2>
+<p>The question that caught him (Red Round 1, Q16):</p>
+<ul class="clues">
+<li>In 1983 the CBF building in this country was burgled and the original Jules Rimet Trophy was lost for good.</li>
+<li>Its emperor Pedro II was deposed in 1889.</li>
+<li>It was supposedly haunted by the "Phantom of '50" after its 1950 loss to Uruguay in the Maracanazo - and it won three World Cup titles with Pele.</li>
+</ul>
+<p class="disc">He answered: Argentina. Correct answer: Brazil.</p>
+<div class="choices">
+<button data-choice="Brazil">Brazil</button>
+<button data-choice="Argentina">Argentina</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> Pele + Maracanazo + Pedro II can only be Brazil. Argentina's
+tell would be Maradona, or Buenos Aires. "South American football country" is the shared
+neighbourhood; the player's name is the door.</p>
+<p class="why"><b>Wait for:</b> the player or the emperor - Pele or Pedro II ends it.</p>
+</div>
+</div>
+
+<!-- 3 Gandhi / Mandela -->
+<div class="card" data-pair="gandhi">
+<h2>3. Gandhi or Mandela?</h2>
+<p>The question that caught him (Red Round 1, Q19):</p>
+<ul class="clues">
+<li>While in South Africa, this person established the Tolstoy Farm.</li>
+<li>This person wrote The Story of My Experiments with Truth.</li>
+<li>Assassinated while praying at Birla House; led the Dandi Salt March in response to a salt tax.</li>
+</ul>
+<p class="disc">He answered: Nelson Mandela. Correct answer: Mahatma Gandhi.</p>
+<div class="choices">
+<button data-choice="Gandhi">Gandhi</button>
+<button data-choice="Mandela">Mandela</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> the Salt March and Birla House are Gandhi, full stop. Both men
+are linked to South Africa, but Mandela's tells are Robben Island (27 years), the ANC, and
+Long Walk to Freedom. "South Africa + moral leader" is the shared neighbourhood; the march
+and the assassination place are the door.</p>
+<p class="why"><b>Wait for:</b> Salt March, Birla House, or Robben Island - each one ends it.</p>
+</div>
+</div>
+
+<!-- 4 Vikings / Franks -->
+<div class="card" data-pair="vikings">
+<h2>4. Vikings or Franks?</h2>
+<p>The question that caught him (Red Round 1, Q24):</p>
+<ul class="clues">
+<li>These people were made to sign the Treaty of Wedmore after losing to Alfred the Great at Edington.</li>
+<li>Their leader Rollo founded Normandy.</li>
+<li>They raided the Lindisfarne monastery and supposedly used the "blood eagle" execution.</li>
+</ul>
+<p class="disc">He answered: Franks. Correct answer: Vikings (the Norse).</p>
+<div class="choices">
+<button data-choice="Vikings">Vikings</button>
+<button data-choice="Franks">Franks</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> Lindisfarne (793) + blood eagle = Norse raiders. The Franks are
+Charlemagne's people, the ones who gave France its name - they were the settled kingdom the
+Norsemen raided and settled beside (Rollo's Normandy was granted by a Frankish king, it was
+not Frankish). "Early medieval Europeans" is the shared neighbourhood; Lindisfarne is the door.</p>
+<p class="why"><b>Wait for:</b> Lindisfarne, blood eagle, or a named Viking leader.</p>
+</div>
+</div>
+
+<!-- 5 Pilgrims / Puritans -->
+<div class="card" data-pair="pilgrims">
+<h2>5. Pilgrims or Puritans?</h2>
+<p>The question that caught him (Red Round 1, Q26):</p>
+<ul class="clues">
+<li>The name of this group appears in an 1825 Felicia Hemans poem about their landing.</li>
+<li>The name was first used in a 1651 work by William Bradford. Also known as Separatists, they were given military advice by Myles Standish.</li>
+<li>They travelled on the Mayflower and founded Plymouth Colony.</li>
+</ul>
+<p class="disc">He answered: Federalists (Harrison had already said Puritans). Correct answer: Pilgrims.</p>
+<div class="choices">
+<button data-choice="Pilgrims">Pilgrims</button>
+<button data-choice="Puritans">Puritans</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> Mayflower + Plymouth Colony, 1620 = Pilgrims. The Puritans
+founded Massachusetts Bay Colony (Boston) in 1630 - a different ship, a different decade.
+And Federalists are not a colony group at all: they are the 1790s American political party
+of Hamilton and Adams, 170 years later. "English religious settlers" is the shared
+neighbourhood; the ship and the colony name are the door.</p>
+<p class="why"><b>Wait for:</b> Mayflower/Plymouth (Pilgrims) vs Massachusetts Bay/Boston (Puritans).</p>
+</div>
+</div>
+
+<!-- 6 Constantine / Caesar -->
+<div class="card" data-pair="constantine">
+<h2>6. Constantine or Julius Caesar?</h2>
+<p>The question that caught him (Red Round 2, Q2):</p>
+<ul class="clues">
+<li>This emperor put his wife Fausta and son Crispus to death.</li>
+<li>He was formally baptized by Eusebius of Nicomedia.</li>
+<li>He won the Civil Wars of the Tetrarchy after defeating Licinius and Maxentius, and claimed a vision of the Chi-Rho.</li>
+</ul>
+<p class="disc">He answered: Julius Caesar. Correct answer: Constantine.</p>
+<div class="choices">
+<button data-choice="Constantine">Constantine</button>
+<button data-choice="Caesar">Julius Caesar</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> the Tetrarchy and Licinius are 4th-century AD - Constantine
+(ruled AD 306-337). Caesar died in 44 BC, about 350 years before any of this happened, and
+never fought Licinius. "Roman emperor" is the shared neighbourhood; the century is the door.</p>
+<p class="why"><b>Wait for:</b> Tetrarchy, Licinius, or the Chi-Rho vision - each one ends it.</p>
+</div>
+</div>
+
+<!-- 7 Copernicus / Newton -->
+<div class="card" data-pair="copernicus">
+<h2>7. Copernicus or Newton?</h2>
+<p>The question that caught him (Red Round 1, Q3):</p>
+<ul class="clues">
+<li>This scientist's views were aggressively challenged by Bartolomeo Spina and Giovanni Maria Tolosani.</li>
+<li>He dedicated his most famous work to Pope Paul III, and Andreas Osiander added a preface calling the theory a mere hypothesis.</li>
+<li>He published On the Revolutions of the Heavenly Spheres.</li>
+</ul>
+<p class="disc">He answered: Newton. Correct answer: Copernicus.</p>
+<div class="choices">
+<button data-choice="Copernicus">Copernicus</button>
+<button data-choice="Newton">Newton</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> On the Revolutions (1543) is the heliocentrism book - Copernicus.
+Newton's book is the Principia (1687), on gravity and motion, over a century later. "Famous
+scientist who upset the Church" is the shared neighbourhood; the book title is the door.</p>
+<p class="why"><b>Wait for:</b> the book title - Revolutions (Copernicus) vs Principia (Newton).</p>
+</div>
+</div>
+
+<!-- 8 Dalai Lama / Emperor -->
+<div class="card" data-pair="dalai">
+<h2>8. Dalai Lama or Emperor?</h2>
+<p>The question that caught him (Red Round 2, Q3):</p>
+<ul class="clues">
+<li>Until the mid-20th century, holders of this title governed under the Ganden Phodrang government, a protectorate of the Qing Dynasty.</li>
+<li>The current holder accepted the Seventeen Point Agreement with China in 1951.</li>
+</ul>
+<p class="disc">He answered: Emperor. Correct answer: Dalai Lama.</p>
+<div class="choices">
+<button data-choice="Dalai Lama">Dalai Lama</button>
+<button data-choice="Emperor">Emperor</button>
+</div>
+<div class="answer">
+<p class="verdict"></p>
+<p class="why"><b>Discriminator:</b> the question asks for a title held by a specific office - the
+Dalai Lama. "Emperor" is a generic title, not the office in the clues, and it fails the
+answer-type check (the clues describe a Tibetan religious-political office, not a Chinese
+emperor). Ganden Phodrang + 1951 agreement = Dalai Lama.</p>
+<p class="why"><b>Wait for:</b> ask "what kind of answer is this - a title, a person, a place?" before speaking.</p>
+</div>
+</div>
+
+<!-- Blank buzz rule -->
+<div class="card">
+<h2>9. The blank buzz (not a pair - a rule)</h2>
+<p>Red Round 1, Q20: the clues were Halley's Comet and a 1910 death, a pen name from a
+riverboat term, The Innocents Abroad, Roughing It. He buzzed and said "I don't know."
+Answer: Mark Twain.</p>
+<p><b>Rule:</b> a buzz with no answer ready is a neg with nothing gained. If the name is not
+in your head by the time your hand moves, do not move your hand. In Round 1, wait for one
+more clue - the giveaway is usually one sentence away.</p>
+</div>
+
+<footer>
+<p><b>How to use it:</b> one pass, first pick counts, then re-read the "wait for" line on any
+card missed. Target: 8/8 before the Sat Dec 12 full simulation. The Gamma week plan's
+Friday Dec 11 slot is this drill, 5 minutes.</p>
+<p><b>Sources:</b> Balaji's full transcription of the Dec 5 Red History rounds 1-2 (chat,
+Dec 5, 2026), and the Round 3 score (9, 10, 11) from the IAC live sheet. All eight clues
+above are the questions as read, shortened only by cutting the final giveaway line.</p>
+<p><b>Gamma materials (verified live Dec 5, 2026, ~23:13 UTC):</b><br>
+Coverage pack, 309 cards:
+<a href="https://balajirci.github.io/2027historyIAC/gamma-history-coverage-pack.html">gamma-history-coverage-pack.html</a><br>
+Simulator:
+<a href="https://balajirci.github.io/2027historyIAC/gamma-history-simulator.html">gamma-history-simulator.html</a><br>
+Note: the coverage pack already contains a Confusables round built Nov 23, before today's
+bee. This drill is the Dec-5-specific supplement - the exact pairs he missed today - not a
+replacement for it.</p>
+</footer>
+</main>
+<script>
+(function(){
+  var correct = {maya:"Maya",brazil:"Brazil",gandhi:"Gandhi",vikings:"Vikings",
+    pilgrims:"Pilgrims",constantine:"Constantine",copernicus:"Copernicus",dalai:"Dalai Lama"};
+  var score = 0, answered = 0;
+  var scoreEl = document.getElementById("score");
+  document.querySelectorAll(".card[data-pair]").forEach(function(card){
+    var pair = card.getAttribute("data-pair");
+    var ans = card.querySelector(".answer");
+    var verdict = ans.querySelector(".verdict");
+    card.querySelectorAll("button").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var picked = btn.getAttribute("data-choice");
+        var right = correct[pair];
+        if (picked === right){
+          score++;
+          verdict.textContent = "Correct - " + right + ".";
+          verdict.className = "verdict good";
+        } else {
+          verdict.textContent = "Not this one - the answer is " + right +
+            " (you picked " + picked + ").";
+          verdict.className = "verdict bad";
+        }
+        ans.classList.add("show");
+        answered++;
+        scoreEl.textContent = "Score: " + score + " / 8 on first pick";
+        card.querySelectorAll("button").forEach(function(b){ b.disabled = true; });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
